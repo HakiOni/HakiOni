@@ -1,8 +1,8 @@
 <img src="assets/banner.svg" alt="Actuariat · Data Science · LLM · Statistiques · Automatisation" width="100%">
  
-### Bonjour, je suis Oniadon
- 
-Je travaille à la croisée de l'**assurance**, du **risque financier** et de la **donnée**, et je m'intéresse par curiosité aux **modèles de langage**, à l'**IA** et plein d'autres sujets : je construis des modèles fiables, explicables et reproductibles, et j'automatise ce qui peut l'être.
+### 👋 Hello, je suis Oniadon
+
+Je travaille à la croisée de l'**assurance**, du **risque financier** et de la **donnée**, et je m'intéresse par curiosité aux **modèles de langage**, à l'**IA** et à bien d'autres sujets. N'hésitez surtout pas à visiter mes repos : j'espère que vous prendrez plaisir à les parcourir !
  
 ---
  
