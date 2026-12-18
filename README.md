@@ -6,13 +6,13 @@ Je travaille à la croisée de l'**assurance**, du **risque financier** et de la
  
 ---
  
-#### Domaines d'Intérêts
+<img src="assets/titre-domaines.svg" alt="Domaines d'Intérêts" height="40">
  
 <img src="assets/domaines.svg" alt="Actuariat, Statistiques, Data Science, LLM, Automatisation, Finance, Données d'enquête (Survey)" width="100%">
  
 ---
  
-#### Apprentissage continu d'outils
+<img src="assets/titre-outils.svg" alt="Apprentissage continu d'outils" height="40">
  
 **Langages**  
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiPjxlbGxpcHNlIGN4PSIxMiIgY3k9IjUiIHJ4PSI4IiByeT0iMyIvPjxwYXRoIGQ9Ik00IDV2MTRjMCAxLjcgMy42IDMgOCAzczgtMS4zIDgtM1Y1Ii8%2BPHBhdGggZD0iTTQgMTJjMCAxLjcgMy42IDMgOCAzczgtMS4zIDgtMyIvPjwvc3ZnPg%3D%3D)
@@ -34,7 +34,7 @@ Je travaille à la croisée de l'**assurance**, du **risque financier** et de la
  
 ---
  
-#### Contact
+<img src="assets/titre-contact.svg" alt="Contact" height="40">
  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/oniadon-hakim-sabi-836823209/)
 [![Email](https://img.shields.io/badge/Email-C5221F?style=for-the-badge&logo=gmail&logoColor=white)](mailto:oniadon.sabi@gmail.com)
