@@ -4,7 +4,7 @@
  
 Actuaire – ISE.
  
-Je travaille à la croisée de l'**assurance**, du **risque financier** et de la **donnée**, et je m'intéresse par curiosité aux **modèles de langage** : je construis des modèles fiables, explicables et reproductibles, et j'automatise ce qui peut l'être.
+Je travaille à la croisée de l'**assurance**, du **risque financier** et de la **donnée**, et je m'intéresse par curiosité aux **modèles de langage**, à l'**IA** et plein d'autres sujets : je construis des modèles fiables, explicables et reproductibles, et j'automatise ce qui peut l'être.
  
 ---
  
